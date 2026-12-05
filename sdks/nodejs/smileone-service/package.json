@@ -1,5 +1,5 @@
 {
-  "name": "matrixsols-smileone-service-sdk",
+  "name": "matrixsols-smileone-sdk",
   "version": "1.0.0",
   "description": "Official Node.js SDK for the Matrix Sols Smile.one Service API (v2)",
   "main": "matrixsols-smileone-service-sdk.js",
