@@ -1,0 +1,18 @@
+{
+  "name": "matrixsols-payment-gateway-sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for Matrix Sols Payment Gateway Services (UPI & Crypto USDT v2)",
+  "main": "matrixsols-payment-gateway-sdk.js",
+  "keywords": ["matrixsols", "upi", "crypto", "usdt", "payment-gateway", "sdk", "api"],
+  "homepage": "https://matrixsols.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matrixsols/Matrix-Sols-API-Source-Code.git",
+    "directory": "sdks/nodejs/payment-gateway"
+  },
+  "author": "Matrix Sols",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

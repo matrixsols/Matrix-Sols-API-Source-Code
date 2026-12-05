@@ -1,0 +1,18 @@
+{
+  "name": "matrixsols-smilecode-service-sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for the Matrix Sols Smile Code Service API (v2)",
+  "main": "matrixsols-smilecode-service-sdk.js",
+  "keywords": ["matrixsols", "smilecode", "vouchers", "gaming", "sdk", "api"],
+  "homepage": "https://matrixsols.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matrixsols/Matrix-Sols-API-Source-Code.git",
+    "directory": "sdks/nodejs/smilecode-service"
+  },
+  "author": "Matrix Sols",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
