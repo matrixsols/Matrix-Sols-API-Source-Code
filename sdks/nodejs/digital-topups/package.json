@@ -1,0 +1,32 @@
+{
+  "name": "matrixsols-digital-topups-sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for the Matrix Sols Digital Topups API (v2)",
+  "main": "matrixsols-digital-topups-sdk.js",
+  "scripts": {
+    "test": "node --test matrixsols-digital-topups-sdk.test.js"
+  },
+  "keywords": [
+    "matrixsols",
+    "digital-topups",
+    "topup",
+    "gaming",
+    "sdk",
+    "api"
+  ],
+  "homepage": "https://matrixsols.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matrixsols/MatrixsolsApisV2.git",
+    "directory": "sdks"
+  },
+  "author": "Matrix Sols",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "matrixsols-digital-topups-sdk.js",
+    "README.md"
+  ]
+}
