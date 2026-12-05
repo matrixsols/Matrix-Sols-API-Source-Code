@@ -53,11 +53,13 @@ const order = await client.createOrder({
 
 ## Available APIs
 
-| API | Description | Docs / Collection |
+| Service | Description | Docs / SDK |
 | :--- | :--- | :--- |
 | **Digital Topups API (v2)** | Wallet balance, product catalog, player ID check, order creation & status | [Node.js SDK](sdks/nodejs/digital-topups/) |
-| **Matrix Pay Gateway (v2)** | UPI dynamic orders & Web3 Crypto (USDT) payment links | [Postman](postman/) |
-| **Smile.one & Smile Code (v2)** | Game topup & voucher service endpoints | [Postman](postman/) |
+| **Matrix Sols — Smile.one Service API (v2)** | Dedicated Smile.one game topup, wallet balance, player validation & order status | [Postman](postman/) |
+| **Matrix Sols — Smile Code Service API (v2)** | Dedicated Smile Code voucher & digital code fulfillment endpoints | [Postman](postman/) |
+| **Matrix Sols — Payment Gateway Services (v2)** | UPI Gateway & Web3 Crypto (USDT) Gateway endpoints for Matrix Sols merchants | [Postman](postman/) |
+| **Matrix Pay — Payment Gateway API (v2)** | Standalone Matrix Pay gateway for dynamic UPI orders & Crypto (USDT) payment links | [Postman](postman/) |
 
 ---
 
